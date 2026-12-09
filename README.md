@@ -108,7 +108,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: Chu Mai Hong
 - Mã học viên: 2A202603377
 - Lớp: Track1
-- Sản phẩm AI: Trợ lý học tập AI giúp sinh viên học theo học liệu môn học, giải thích có dẫn nguồn và hỗ trợ giảng viên rà soát câu trả lời.
+- Sản phẩm AI: Nền tảng kho học liệu thông minh và trợ giảng học thuật, giúp số hóa/kiểm duyệt học liệu, hỗ trợ sinh viên học bằng AI có trích dẫn và giúp giảng viên, thư viện theo dõi hoạt động học tập.
 
 | Nhiệm vụ | File |
 |---|---|
