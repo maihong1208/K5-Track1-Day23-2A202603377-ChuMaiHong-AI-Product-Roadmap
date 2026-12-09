@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Lộ trình trợ lý học tập AI</title>
+  <desc id="description">Thử trợ lý học tập có dẫn nguồn cho một môn, với cổng chất lượng và điều kiện dừng.</desc>
+  <rect width="1600" height="900" fill="#f3f6fb"/>
+  <rect x="0" y="0" width="1600" height="16" fill="#2457a7"/>
+  <text x="90" y="86" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2457a7">QUYẾT ĐỊNH · THỬ NGHIỆM CÓ GIỚI HẠN</text>
+  <text x="90" y="145" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#172b4d">Trợ lý học tập AI · một môn học</text>
+  <rect x="90" y="180" width="1420" height="155" rx="18" fill="#17345f"/>
+  <text x="125" y="225" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#9fc4ff">KẾT LUẬN</text>
+  <text x="125" y="270" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Thử gợi ý học tập có dẫn nguồn, giảng viên duyệt mọi câu trả lời.</text>
+  <text x="125" y="310" font-family="Arial, sans-serif" font-size="22" fill="#ffffff">Ngày 60 chỉ lên Mức 1 nếu đúng ≥ 95% trên 500 tình huống và 0 lỗi nghiêm trọng trên 300.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="90" y="375" width="450" height="205" rx="16" fill="#ffffff" stroke="#d7e1ef" stroke-width="2"/>
+    <text x="120" y="418" font-size="20" font-weight="700" fill="#2457a7">BÂY GIỜ · giao ngày 60</text>
+    <text x="120" y="458" font-size="22" font-weight="700" fill="#172b4d">Quyền học liệu · bộ đề</text>
+    <text x="120" y="492" font-size="22" fill="#172b4d">500 ca · thử có duyệt</text>
+    <text x="120" y="540" font-size="18" fill="#52657f">Đo đúng, hữu ích, lỗi nghiêm trọng</text>
+    <rect x="575" y="375" width="450" height="205" rx="16" fill="#ffffff" stroke="#d7e1ef" stroke-width="2"/>
+    <text x="605" y="418" font-size="20" font-weight="700" fill="#2457a7">TIẾP THEO · quyết định ngày 90</text>
+    <text x="605" y="458" font-size="22" font-weight="700" fill="#172b4d">Chỉ tự gửi câu rủi ro thấp</text>
+    <text x="605" y="492" font-size="22" fill="#172b4d">nếu đúng ≥ 97% trên 500 ca mới</text>
+    <text x="605" y="540" font-size="18" fill="#52657f">Giữ chuyển tuyến và đường lùi</text>
+    <rect x="1060" y="375" width="450" height="205" rx="16" fill="#ffffff" stroke="#d7e1ef" stroke-width="2"/>
+    <text x="1090" y="418" font-size="20" font-weight="700" fill="#2457a7">SAU NÀY · chỉ khi có bằng chứng</text>
+    <text x="1090" y="458" font-size="22" font-weight="700" fill="#172b4d">Mở rộng môn / cá nhân hóa</text>
+    <text x="1090" y="492" font-size="22" fill="#172b4d">khi có quyền dữ liệu và giá trị</text>
+    <text x="1090" y="540" font-size="18" fill="#52657f">Chưa cam kết ngày giao</text>
+  </g>
+  <rect x="90" y="615" width="1420" height="190" rx="16" fill="#e7eef8"/>
+  <text x="125" y="660" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2457a7">ĐIỀU KIỆN DỪNG &amp; NGUỒN LỰC</text>
+  <text x="125" y="703" font-family="Arial, sans-serif" font-size="21" fill="#172b4d">Nếu không đạt cổng hoặc có lỗi nghiêm trọng: dừng gửi, báo giảng viên, quay về chế độ nội bộ.</text>
+  <text x="125" y="744" font-family="Arial, sans-serif" font-size="21" fill="#172b4d">Cần: giảng viên phụ trách, chủ sản phẩm, học liệu được phép dùng, bộ đề và nhật ký.</text>
+  <text x="125" y="782" font-family="Arial, sans-serif" font-size="17" fill="#52657f">Chi phí/giá trị trong bản này là ước lượng, chưa có CS9; phải xác minh trước khi đầu tư/mở rộng.</text>
+  <text x="90" y="855" font-family="Arial, sans-serif" font-size="17" fill="#64748b">Rà soát ngày 30 / 60 / 90 và mỗi khi mô hình hoặc quy định thay đổi</text>
+</svg>

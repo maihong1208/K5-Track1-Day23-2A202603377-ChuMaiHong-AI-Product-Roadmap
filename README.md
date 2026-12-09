@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Chu Mai Hong
+- Mã học viên: 2A202603377
+- Lớp: Track1
+- Sản phẩm AI: Trợ lý học tập AI giúp sinh viên học theo học liệu môn học, giải thích có dẫn nguồn và hỗ trợ giảng viên rà soát câu trả lời.
 
 | Nhiệm vụ | File |
 |---|---|
